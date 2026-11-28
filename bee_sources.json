@@ -18612,11 +18612,144 @@
       "timeliness_score": "中",
       "search_keywords": "SignNet multilingual sign language ECCV 2026",
       "source": "GitHub 搜索 (multilingual dataset 2026, updated)"
+    },
+    {
+      "name": "code-switching/naturalness",
+      "url": "https://huggingface.co/datasets/code-switching/naturalness",
+      "languages": [
+        "ar",
+        "su",
+        "jv",
+        "id",
+        "en",
+        "fr",
+        "ha",
+        "hi"
+      ],
+      "size": "unknown",
+      "license": "unknown",
+      "category": "Evaluation Benchmark",
+      "description": "Code-switching naturalness evaluation benchmark covering 8+ languages including Arabic, Sundanese, Javanese, Indonesian, English, French, Hausa, Hindi."
+    },
+    {
+      "name": "code-switching/topic-classification",
+      "url": "https://huggingface.co/datasets/code-switching/topic-classification",
+      "languages": [
+        "ar",
+        "su",
+        "jv",
+        "id",
+        "en",
+        "fr"
+      ],
+      "size": "unknown",
+      "license": "unknown",
+      "category": "Evaluation Benchmark",
+      "description": "Code-switching topic classification benchmark. Zero-shot and standard classification on code-switched text across 6 languages."
+    },
+    {
+      "name": "code-switching/text-summarization",
+      "url": "https://huggingface.co/datasets/code-switching/text-summarization",
+      "languages": [
+        "ar",
+        "su",
+        "jv",
+        "id",
+        "en",
+        "ha",
+        "fr"
+      ],
+      "size": "unknown",
+      "license": "unknown",
+      "category": "Evaluation Benchmark",
+      "description": "Code-switching text summarization benchmark covering 7 languages including Arabic, Sundanese, Javanese, Indonesian, English, Hausa, French."
+    },
+    {
+      "name": "browndw/human-ai-parallel-corpus-es-biber",
+      "url": "https://huggingface.co/datasets/browndw/human-ai-parallel-corpus-es-biber",
+      "languages": [
+        "es",
+        "en"
+      ],
+      "size": "unknown",
+      "license": "unknown",
+      "category": "Parallel Corpus / MT",
+      "description": "Human-AI parallel corpus for Spanish with Biber multi-dimensional register analysis. Compares human translations with AI-generated translations."
+    },
+    {
+      "name": "browndw/human-ai-parallel-corpus-spanish",
+      "url": "https://huggingface.co/datasets/browndw/human-ai-parallel-corpus-spanish",
+      "languages": [
+        "es",
+        "en"
+      ],
+      "size": "unknown",
+      "license": "unknown",
+      "category": "Parallel Corpus / MT",
+      "description": "Human-AI Spanish parallel corpus for comparing translation quality between human and machine translation outputs."
+    },
+    {
+      "name": "nassimjp/pashto-thai-parallel-corpus",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-thai-parallel-corpus",
+      "languages": [
+        "ps",
+        "th"
+      ],
+      "size": "unknown",
+      "license": "unknown",
+      "category": "Parallel Corpus / MT",
+      "description": "Pashto-Thai parallel corpus — an extremely rare and unusual language pair for MT research."
+    },
+    {
+      "name": "nassimjp/spanish-pashto-parallel-reverse-corpus",
+      "url": "https://huggingface.co/datasets/nassimjp/spanish-pashto-parallel-reverse-corpus",
+      "languages": [
+        "es",
+        "ps"
+      ],
+      "size": "unknown",
+      "license": "unknown",
+      "category": "Parallel Corpus / MT",
+      "description": "Spanish-Pashto parallel reverse corpus for MT between a high-resource and low-resource language."
+    },
+    {
+      "name": "somu9/UltraData-Code-en",
+      "url": "https://huggingface.co/datasets/somu9/UltraData-Code-en",
+      "languages": [
+        "en"
+      ],
+      "size": "100M-1B samples",
+      "license": "Apache-2.0",
+      "category": "Code / SFT",
+      "description": "CJK-filtered English derivative of openbmb/UltraData-Code. 100M-1B scale code dataset filtered for non-CJK content. Apache-2.0 licensed."
+    },
+    {
+      "name": "somu9/UltraData-Math-en",
+      "url": "https://huggingface.co/datasets/somu9/UltraData-Math-en",
+      "languages": [
+        "en"
+      ],
+      "size": "100M-1B samples",
+      "license": "Apache-2.0",
+      "category": "Math / SFT",
+      "description": "CJK-filtered English derivative of openbmb/UltraData-Math. 100M-1B scale math dataset filtered for non-CJK content. Apache-2.0 licensed."
+    },
+    {
+      "name": "msingiai/sauti-asr-v2-code-switching-benchmark",
+      "url": "https://huggingface.co/datasets/msingiai/sauti-asr-v2-code-switching-benchmark",
+      "languages": [
+        "sw",
+        "en",
+        "other African"
+      ],
+      "size": "unknown",
+      "license": "unknown",
+      "category": "Speech / ASR",
+      "description": "Sauti ASR v2 code-switching benchmark for evaluating speech recognition in code-switched African language contexts."
     }
   ],
-  "total_datasets": 943,
-  "last_merge": "2026-11-25",
-  "total_sources": 894,
-  "last_update_note": "Round 85 incremental merge",
-  "last_updated": "2026-11-18"
+  "last_merge": "2026-11-29",
+  "total_sources": 953,
+  "last_update_note": "Round 91: +10 new multilingual datasets",
+  "last_updated": "2026-11-29"
 }
