@@ -18746,10 +18746,158 @@
       "license": "unknown",
       "category": "Speech / ASR",
       "description": "Sauti ASR v2 code-switching benchmark for evaluating speech recognition in code-switched African language contexts."
+    },
+    {
+      "name": "Rish132/bhashapolicy-multilingual-civic-qa",
+      "url": "https://huggingface.co/datasets/Rish132/bhashapolicy-multilingual-civic-qa",
+      "languages": [
+        "en",
+        "hi",
+        "ta",
+        "bn",
+        "mr"
+      ],
+      "size": "Multilingual QA pairs across 5 languages",
+      "license": "Apache-2.0",
+      "category": "微调",
+      "description": "BhashaPolicy multilingual civic QA dataset covering Indian consumer protection law, data protection (DPDP Act 2023), and civic policy questions in English, Hindi, Tamil, Bengali, and Marathi. Includes grounded and refusal-type responses for safety evaluation.",
+      "discovered_date": "2026-11-26",
+      "last_updated": "2026-11-25",
+      "release_version": null,
+      "timeliness_score": "高",
+      "search_keywords": "multilingual HuggingFace API lastModified",
+      "source": "HuggingFace API search"
+    },
+    {
+      "name": "sag-uniroma2/FrameLLaMA-Multilingual-Instructions",
+      "url": "https://huggingface.co/datasets/sag-uniroma2/FrameLLaMA-Multilingual-Instructions",
+      "languages": [
+        "en",
+        "it",
+        "ur"
+      ],
+      "size": "Instruction dataset (size unspecified)",
+      "license": "Apache-2.0",
+      "category": "微调",
+      "description": "FrameLLaMA multilingual instruction dataset for frame-semantic aware QA and text generation in English, Italian, and Urdu. Part of the FrameLLaMA project integrating FrameNet-style semantic frames into LLM instruction tuning.",
+      "discovered_date": "2026-11-26",
+      "last_updated": "2026-11-25",
+      "release_version": null,
+      "timeliness_score": "高",
+      "search_keywords": "multilingual HuggingFace API lastModified",
+      "source": "HuggingFace API search"
+    },
+    {
+      "name": "davidguzmanr/multilingual-mos-listening-test",
+      "url": "https://huggingface.co/datasets/davidguzmanr/multilingual-mos-listening-test",
+      "languages": [
+        "ha",
+        "sw",
+        "yo"
+      ],
+      "size": "Audio listening test data (15 downloads)",
+      "license": "Unknown (check dataset card)",
+      "category": "评估",
+      "description": "Multilingual Mean Opinion Score (MOS) listening test dataset for African languages: Hausa, Swahili, and Yoruba. Used for evaluating speech synthesis quality in low-resource African languages via audio classification.",
+      "discovered_date": "2026-11-26",
+      "last_updated": "2026-11-25",
+      "release_version": null,
+      "timeliness_score": "高",
+      "search_keywords": "multilingual HuggingFace API lastModified",
+      "source": "HuggingFace API search"
+    },
+    {
+      "name": "husnainbinmunawar/polyretrieve-multilingual-derived",
+      "url": "https://huggingface.co/datasets/husnainbinmunawar/polyretrieve-multilingual-derived",
+      "languages": [
+        "multilingual"
+      ],
+      "size": "Retrieval dataset (size unspecified)",
+      "license": "Unknown",
+      "category": "微调",
+      "description": "PolyRetrieve multilingual derived dataset for cross-lingual information retrieval. Designed for training and evaluating multilingual retrieval systems.",
+      "discovered_date": "2026-11-26",
+      "last_updated": "2026-11-25",
+      "release_version": null,
+      "timeliness_score": "高",
+      "search_keywords": "multilingual HuggingFace API lastModified",
+      "source": "HuggingFace API search"
+    },
+    {
+      "name": "Multilingual-Multimodal-NLP/VeriScope",
+      "url": "https://huggingface.co/datasets/Multilingual-Multimodal-NLP/VeriScope",
+      "languages": [
+        "en"
+      ],
+      "size": "Verification dataset (24 downloads)",
+      "license": "Unknown",
+      "category": "评估",
+      "description": "VeriScope verification benchmark from the Multilingual-Multimodal-NLP group. Published by the same team behind WebWorld-SFT-10k and FinanceComplexQA. Likely related to fact-checking or claim verification.",
+      "discovered_date": "2026-11-26",
+      "last_updated": "2026-11-24",
+      "release_version": null,
+      "timeliness_score": "高",
+      "search_keywords": "multilingual HuggingFace API lastModified",
+      "source": "HuggingFace API search"
+    },
+    {
+      "name": "CivicAssist-AI/multilingual-civic-complaints",
+      "url": "https://huggingface.co/datasets/CivicAssist-AI/multilingual-civic-complaints",
+      "languages": [
+        "multilingual"
+      ],
+      "size": "Civic complaints dataset (17 downloads)",
+      "license": "Unknown",
+      "category": "微调",
+      "description": "Multilingual civic complaints dataset for training AI systems to handle citizen complaints and civic issue reporting across multiple languages. Part of the CivicAssist-AI initiative.",
+      "discovered_date": "2026-11-26",
+      "last_updated": "2026-11-24",
+      "release_version": null,
+      "timeliness_score": "高",
+      "search_keywords": "multilingual HuggingFace API lastModified",
+      "source": "HuggingFace API search"
+    },
+    {
+      "name": "ampixa/audio-multilingual",
+      "url": "https://huggingface.co/datasets/ampixa/audio-multilingual",
+      "languages": [
+        "multilingual"
+      ],
+      "size": "Audio dataset (27 downloads)",
+      "license": "Unknown",
+      "category": "微调",
+      "description": "Multilingual audio dataset from Ampixa. Limited metadata available; likely speech/audio training data across multiple languages.",
+      "discovered_date": "2026-11-26",
+      "last_updated": "2026-11-23",
+      "release_version": null,
+      "timeliness_score": "中",
+      "search_keywords": "multilingual HuggingFace API lastModified",
+      "source": "HuggingFace API search"
+    },
+    {
+      "name": "Zenodo-ML/Forms-Legal-Multilingual-Legal-Templates-Corpus",
+      "url": "https://huggingface.co/datasets/Zenodo-ML/Forms-Legal-Multilingual-Legal-Templates-Corpus",
+      "languages": [
+        "en",
+        "es",
+        "pt",
+        "de",
+        "fr"
+      ],
+      "size": "Legal templates corpus (23 downloads)",
+      "license": "Unknown",
+      "category": "微调",
+      "description": "Forms-Legal multilingual legal templates corpus for legal document generation across English, Spanish, Portuguese, German, and French. Mirror/derivative of forms-legal/legal-templates-multilingual (already tracked). Zenodo-ML redistribution.",
+      "discovered_date": "2026-11-26",
+      "last_updated": "2026-11-24",
+      "release_version": null,
+      "timeliness_score": "中",
+      "search_keywords": "multilingual legal HuggingFace API lastModified",
+      "source": "HuggingFace API search"
     }
   ],
-  "last_merge": "2026-11-29",
-  "total_sources": 953,
-  "last_update_note": "Round 91: +10 new multilingual datasets",
-  "last_updated": "2026-11-29"
+  "last_merge": "2026-12-02",
+  "total_sources": 961,
+  "last_update_note": "Round 94 增量合并: 新增 8 个数据集",
+  "last_updated": "2026-12-02"
 }
