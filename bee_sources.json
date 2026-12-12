@@ -1,5 +1,5 @@
 {
-  "search_date": "2026-11-25",
+  "search_date": "2026-12-13",
   "search_summary": "Round 87: 18 new datasets from incremental sourcing",
   "sources": [
     {
@@ -19101,10 +19101,33 @@
       "license": "Unknown",
       "category": "安全对齐",
       "description": "Multilingual phishing email detection dataset covering Indonesian and English. Targets email-based security threat classification."
+    },
+    {
+      "name": "ronak-wani/Wiki2019-multilingual-dense-embeddings",
+      "url": "https://huggingface.co/datasets/ronak-wani/Wiki2019-multilingual-dense-embeddings",
+      "languages": [
+        "ar",
+        "bn",
+        "en",
+        "fi",
+        "ja"
+      ],
+      "size": "unknown",
+      "license": "unknown",
+      "category": "NLU/嵌入",
+      "description": "Multilingual dense embeddings dataset derived from Wikipedia 2019, covering 5 languages (Arabic, Bengali, English, Finnish, Japanese). Useful for cross-lingual retrieval and semantic similarity tasks.",
+      "discovered_date": "2026-12-13",
+      "last_updated": "2026-12-11",
+      "release_version": null,
+      "timeliness_score": "高",
+      "downloads": 106,
+      "likes": 0,
+      "search_keywords": "multilingual",
+      "source": "HuggingFace API (multilingual query, lastModified)"
     }
   ],
-  "last_merge": "2026-12-04",
-  "total_sources": 969,
+  "last_merge": "2026-12-13",
+  "total_sources": 970,
   "last_update_note": "Round 94 增量合并: 新增 8 个数据集",
   "last_updated": "2026-12-04"
 }
